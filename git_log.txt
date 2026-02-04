@@ -1,0 +1,36 @@
+commit 75983f5ed7ccc4a1f6e6ecfa5090046d7f64b8d1
+Merge: d99557f b160683
+Author: Andy <andresdelao027@gmail.com>
+Date:   Tue Feb 3 21:05:38 2026 -0800
+
+    Resolve merge conflict in index.html
+
+commit b160683ed5625612917e03a5b22f63b2dead1198
+Author: Andy <andresdelao027@gmail.com>
+Date:   Tue Feb 3 21:03:08 2026 -0800
+
+    Add favorite movie/game div
+
+commit d99557fdb22ca4c9cb4a6fd28965e293e280cfb6
+Author: Andy <andresdelao027@gmail.com>
+Date:   Tue Feb 3 21:01:33 2026 -0800
+
+    Add favorite food div
+
+commit dd8f9a8f78fc9f06b730fe32286dd44e501b18bc
+Author: Andy <andresdelao027@gmail.com>
+Date:   Tue Feb 3 20:56:29 2026 -0800
+
+    Add README describing the repository
+
+commit 53d50f17d65c1d00af686547cb8a36950cbac0bb
+Author: Andy <andresdelao027@gmail.com>
+Date:   Tue Feb 3 20:35:54 2026 -0800
+
+    Fill in name and project idea
+
+commit 1d2bfc0c7ca5c63bb12bd6add9fed720c852ae70
+Author: JValenzuela1 <74166160+JValenzuela1@users.noreply.github.com>
+Date:   Wed Aug 28 01:13:39 2024 -0700
+
+    Added index.html
